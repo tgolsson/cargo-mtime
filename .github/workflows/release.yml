@@ -38,6 +38,18 @@ jobs:
             bin: cargo-mtime
             command: build
 
+          - release_for: windows-x86_64
+            os: windows-latest
+            target: x86_64-pc-windows-msvc
+            bin: cargo-mtime.exe
+            command: build
+
+          - release_for: windows-aarch64
+            os: windows-latest
+            target: aarch64-pc-windows-msvc
+            bin: cargo-mtime.exe
+            command: build
+
     runs-on: ${{ matrix.platform.os }}
     steps:
       - name: Checkout
