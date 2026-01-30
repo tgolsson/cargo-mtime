@@ -207,7 +207,7 @@ async fn main() {
             Some(Ok(entry)) => {
                 metrics.files_processed.fetch_add(1, Ordering::Relaxed);
 
-                let is_file = entry.file_type().await.map_or(false, |t| t.is_file());
+                let is_file = entry.file_type().await.is_ok_and(|t| t.is_file());
 
                 if !is_file {
                     metrics.files_was_directory.fetch_add(1, Ordering::Relaxed);

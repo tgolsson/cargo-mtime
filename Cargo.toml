@@ -2,7 +2,7 @@
 name = "cargo-mtime"
 version = "0.1.1"
 edition = "2021"
-author = "Tom Solberg <me@sbg.dev>"
+authors = ["Tom Solberg <me@sbg.dev>"]
 repository = "https://github.com/tgolsson/cargo-mtime"
 license = "MIT OR Apache-2.0"
 description = "Simple tool to manage file mtime values in sandboxed compilation."
